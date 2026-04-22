@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
-import CounterPage from './screens/CounterPage';
-import HistoryPage from './screens/HistoryPage';
-import SettingsPage from './screens/SettingsPage';
+import CounterPage from './screens/AnaSayaEkrani';
+import HistoryPage from './screens/BosGecmisDurumu';
+import SettingsPage from './screens/KaranlikTemaGorunumu';
 import { storage, STORAGE_KEYS } from './utils/storage';
 import type { CounterState, Theme } from './types/counter';
 
@@ -116,6 +116,16 @@ function App() {
           }
         />
         <Route
+          path="/history"
+          element={
+            <HistoryPage
+              history={state.history}
+              theme={theme}
+              onToggleTheme={toggleTheme}
+            />
+          }
+        />
+        <Route
           path="/settings"
           element={
             <SettingsPage
@@ -123,16 +133,6 @@ function App() {
               onToggleTheme={toggleTheme}
               onClearHistory={clearHistory}
               historyCount={state.history.length}
-            />
-          }
-        />
-        <Route
-          path="/history"
-          element={
-            <HistoryPage
-              history={state.history}
-              theme={theme}
-              onToggleTheme={toggleTheme}
             />
           }
         />
