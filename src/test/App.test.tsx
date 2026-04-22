@@ -28,7 +28,7 @@ describe('App', () => {
         <App />
       </BrowserRouter>
     )
-    expect(screen.getByText('Sayaç')).toBeInTheDocument()
+    expect(screen.getByText('Sayac-app-37052')).toBeInTheDocument()
     expect(screen.getByText('0')).toBeInTheDocument()
   })
 

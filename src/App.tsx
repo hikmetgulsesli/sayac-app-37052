@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import CounterPage from './screens/CounterPage';
 import HistoryPage from './screens/HistoryPage';
+import AnaSayaEkrani from './screens/AnaSayaEkrani';
+import KaranlikTemaGorunumu from './screens/KaranlikTemaGorunumu';
 import { storage, STORAGE_KEYS } from './utils/storage';
 import type { CounterState, Theme } from './types/counter';
 
@@ -99,9 +101,19 @@ function App() {
             <CounterPage
               value={state.value}
               theme={theme}
+              history={state.history}
               onIncrement={increment}
               onDecrement={decrement}
               onReset={reset}
+              onToggleTheme={toggleTheme}
+            />
+          }
+        />
+        <Route
+          path="/anasayac"
+          element={
+            <AnaSayaEkrani
+              theme={theme}
               onToggleTheme={toggleTheme}
             />
           }
@@ -111,6 +123,15 @@ function App() {
           element={
             <HistoryPage
               history={state.history}
+              theme={theme}
+              onToggleTheme={toggleTheme}
+            />
+          }
+        />
+        <Route
+          path="/settings"
+          element={
+            <KaranlikTemaGorunumu
               theme={theme}
               onToggleTheme={toggleTheme}
             />
