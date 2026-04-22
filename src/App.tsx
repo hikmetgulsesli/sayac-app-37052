@@ -2,7 +2,8 @@ import { useState, useEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import CounterPage from './screens/CounterPage';
 import HistoryPage from './screens/HistoryPage';
-import SettingsPage from './screens/SettingsPage';
+import AnaSayaEkrani from './screens/AnaSayaEkrani';
+import KaranlikTemaGorunumu from './screens/KaranlikTemaGorunumu';
 import { storage, STORAGE_KEYS } from './utils/storage';
 import type { CounterState, Theme } from './types/counter';
 
@@ -91,13 +92,6 @@ function App() {
     setTheme(prev => (prev === 'light' ? 'dark' : 'light'));
   };
 
-  const clearHistory = () => {
-    setState(prev => ({
-      ...prev,
-      history: [],
-    }));
-  };
-
   return (
     <div className={`min-h-screen transition-colors duration-300 ${theme === 'dark' ? 'dark bg-[#040e1f]' : 'bg-[#f4f6ff]'}`}>
       <Routes>
@@ -116,13 +110,11 @@ function App() {
           }
         />
         <Route
-          path="/settings"
+          path="/anasayac"
           element={
-            <SettingsPage
+            <AnaSayaEkrani
               theme={theme}
               onToggleTheme={toggleTheme}
-              onClearHistory={clearHistory}
-              historyCount={state.history.length}
             />
           }
         />
@@ -131,6 +123,15 @@ function App() {
           element={
             <HistoryPage
               history={state.history}
+              theme={theme}
+              onToggleTheme={toggleTheme}
+            />
+          }
+        />
+        <Route
+          path="/settings"
+          element={
+            <KaranlikTemaGorunumu
               theme={theme}
               onToggleTheme={toggleTheme}
             />
