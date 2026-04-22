@@ -1,0 +1,79 @@
+/* design-tokens.css -- auto-generated from Stitch HTML */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+:root {
+  --color-on-primary-fixed: #000000;
+  --color-primary-container: #9396ff;
+  --color-on-tertiary: #ffeef4;
+  --color-primary-dim: #3939c7;
+  --color-background: #f4f6ff;
+  --color-surface: #f4f6ff;
+  --color-error-container: #f74b6d;
+  --color-outline-variant: #a2adc4;
+  --color-on-surface: #242f41;
+  --color-inverse-on-surface: #929db4;
+  --color-secondary-fixed-dim: #ceb9ff;
+  --color-surface-dim: #c3d5f8;
+  --color-outline: #6c778c;
+  --color-on-primary-container: #0a0081;
+  --color-secondary: #6a37d4;
+  --color-surface-variant: #cdddfe;
+  --color-primary-fixed: #9396ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary-fixed-dim: #8387ff;
+  --color-surface-container: #dee8ff;
+  --color-on-tertiary-fixed-variant: #6e1354;
+  --color-surface-tint: #4647d3;
+  --color-tertiary-fixed: #ff8ed2;
+  --color-surface-container-low: #ecf1ff;
+  --color-on-primary: #f4f1ff;
+  --color-tertiary-container: #ff8ed2;
+  --color-surface-container-high: #d5e3ff;
+  --color-on-secondary-fixed-variant: #5f28c8;
+  --color-tertiary-fixed-dim: #ef81c4;
+  --color-secondary-dim: #5e26c7;
+  --color-on-tertiary-container: #63054a;
+  --color-inverse-primary: #8083ff;
+  --color-surface-bright: #f4f6ff;
+  --color-surface-container-highest: #cdddfe;
+  --color-on-error-container: #510017;
+  --color-on-surface-variant: #515c70;
+  --color-secondary-container: #dac9ff;
+  --color-on-secondary-fixed: #40009b;
+  --color-on-primary-fixed-variant: #0e009d;
+  --color-inverse-surface: #040e1f;
+  --color-on-error: #ffefef;
+  --color-on-secondary: #f8f0ff;
+  --color-secondary-fixed: #dac9ff;
+  --color-on-background: #242f41;
+  --color-on-secondary-container: #5517bf;
+  --color-error: #b41340;
+  --color-on-tertiary-fixed: #3b002b;
+  --color-primary: #4647d3;
+  --color-tertiary: #963776;
+  --color-error-dim: #a70138;
+  --color-tertiary-dim: #882a69;
+  --font-headline: 'Space Grotesk', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-label: 'Inter', sans-serif;
+  --radius-DEFAULT: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+  --radius-full: 9999px;
+}
+
+.dark {
+  --color-background: #040e1f;
+  --color-surface: #040e1f;
+  --color-on-surface: #f4f6ff;
+  --color-on-background: #f4f6ff;
+  --color-surface-variant: #242f41;
+  --color-surface-container: #111c2d;
+  --color-surface-container-low: #0a1525;
+  --color-surface-container-high: #1a2535;
+  --color-surface-container-highest: #242f41;
+  --color-outline: #6c778c;
+  --color-outline-variant: #515c70;
+}
