@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#929db4",
+                        "surface-dim": "#c3d5f8",
+                        "on-tertiary-fixed-variant": "#6e1354",
+                        "tertiary-fixed-dim": "#ef81c4",
+                        "primary-fixed": "#9396ff",
+                        "tertiary-fixed": "#ff8ed2",
+                        "secondary-fixed": "#dac9ff",
+                        "secondary": "#6a37d4",
+                        "on-secondary-fixed-variant": "#5f28c8",
+                        "outline-variant": "#a2adc4",
+                        "surface-variant": "#cdddfe",
+                        "on-error": "#ffefef",
+                        "on-primary-fixed-variant": "#0e009d",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#f74b6d",
+                        "background": "#f4f6ff",
+                        "primary-fixed-dim": "#8387ff",
+                        "inverse-primary": "#8083ff",
+                        "on-secondary-container": "#5517bf",
+                        "on-error-container": "#510017",
+                        "outline": "#6c778c",
+                        "tertiary-container": "#ff8ed2",
+                        "on-surface-variant": "#515c70",
+                        "surface-container-highest": "#cdddfe",
+                        "primary": "#4647d3",
+                        "surface-container-low": "#ecf1ff",
+                        "tertiary": "#963776",
+                        "surface-bright": "#f4f6ff",
+                        "inverse-surface": "#040e1f",
+                        "tertiary-dim": "#882a69",
+                        "on-tertiary-container": "#63054a",
+                        "primary-dim": "#3939c7",
+                        "surface": "#f4f6ff",
+                        "on-primary": "#f4f1ff",
+                        "on-tertiary": "#ffeef4",
+                        "surface-tint": "#4647d3",
+                        "surface-container-high": "#d5e3ff",
+                        "on-background": "#242f41",
+                        "on-secondary": "#f8f0ff",
+                        "secondary-dim": "#5e26c7",
+                        "on-tertiary-fixed": "#3b002b",
+                        "secondary-container": "#dac9ff",
+                        "on-secondary-fixed": "#40009b",
+                        "surface-container": "#dee8ff",
+                        "on-primary-container": "#0a0081",
+                        "error": "#b41340",
+                        "error-dim": "#a70138",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-primary-fixed": "#000000",
+                        "on-surface": "#242f41",
+                        "primary-container": "#9396ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {}
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-indigo-50/50 backdrop-blur-xl docked full-width top-0 bg-opacity-80 flex justify-between items-center w-full px-6 py-4 sticky z-40 text-indigo-600">
+<div class="flex items-center gap-4">
+<h1 class="text-xl font-bold tracking-tighter text-indigo-600 font-['Space_Grotesk']">Sayac-app-37052</h1>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Toggle Theme" class="p-2 rounded-full hover:bg-indigo-100/50 transition-colors scale-95 active:scale-90 duration-200 text-indigo-600 focus:outline-none focus:ring-2 focus:ring-outline">
+<span class="material-symbols-outlined" data-icon="light_mode">light_mode</span>
+</button>
+<button aria-label="Settings" class="p-2 rounded-full hover:bg-indigo-100/50 transition-colors scale-95 active:scale-90 duration-200 text-indigo-600 focus:outline-none focus:ring-2 focus:ring-outline">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 w-full max-w-6xl mx-auto px-4 md:px-8 py-8 md:py-16 pb-32 flex flex-col lg:flex-row gap-12 lg:gap-24 relative">
+<!-- Counter Area -->
+<section class="flex-1 flex flex-col justify-center items-center relative min-h-[512px] lg:min-h-0">
+<!-- Decorative Glow Background -->
+<div class="absolute w-64 h-64 bg-primary-container rounded-full blur-[100px] opacity-40 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 -z-10 pointer-events-none"></div>
+<!-- Counter Display -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-12 lg:p-20 flex flex-col items-center justify-center relative w-full max-w-md" style="box-shadow: 0px 20px 40px rgba(36, 47, 65, 0.06);">
+<h2 class="sr-only">Güncel Sayaç Değeri</h2>
+<!-- The Hero Number -->
+<div aria-live="polite" class="font-display font-bold text-[8rem] lg:text-[10rem] leading-none tracking-[-0.04em] text-primary tabular-nums select-all relative z-10">
+                    15
+                </div>
+<p class="font-label text-on-surface-variant text-sm mt-4 tracking-wider uppercase">Toplam Sayı</p>
+<!-- Primary Controls -->
+<div class="flex items-center justify-center gap-6 mt-12 w-full">
+<button aria-label="Azalt" class="w-16 h-16 rounded-[1rem] bg-surface-container-low text-on-surface hover:bg-surface-container-highest transition-all duration-200 active:scale-95 flex items-center justify-center group focus:outline-none focus:ring-2 focus:ring-outline focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+<span class="material-symbols-outlined text-3xl group-hover:text-error transition-colors" data-icon="remove">remove</span>
+</button>
+<button aria-label="Arttir" class="w-20 h-20 rounded-[1.25rem] bg-gradient-to-br from-primary to-primary-container text-on-primary hover:opacity-90 transition-all duration-200 active:scale-95 flex items-center justify-center shadow-[0_20px_40px_rgba(70,71,211,0.2)] focus:outline-none focus:ring-2 focus:ring-outline focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+<span class="material-symbols-outlined text-4xl" data-icon="add">add</span>
+</button>
+</div>
+<!-- Secondary Control -->
+<button aria-label="Sıfırla" class="mt-10 px-6 py-3 rounded-full bg-surface text-secondary hover:bg-secondary-container transition-all duration-200 active:scale-95 flex items-center gap-2 font-label font-medium text-sm focus:outline-none focus:ring-2 focus:ring-outline">
+<span class="material-symbols-outlined text-xl" data-icon="refresh">refresh</span>
+<span>Sıfırla</span>
+</button>
+</div>
+</section>
+<!-- History Sidebar -->
+<aside class="w-full lg:w-96 flex flex-col gap-6">
+<div class="flex items-center justify-between px-2">
+<h3 class="font-headline text-2xl font-semibold text-on-surface tracking-tight">İşlem Geçmişi</h3>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="history">history</span>
+</div>
+<!-- History List Container -->
+<div class="bg-surface-container-low rounded-[1.5rem] p-4 flex flex-col gap-3 relative overflow-hidden" style="outline: 1px solid rgba(162, 173, 196, 0.15);">
+<div class="absolute inset-x-0 top-0 h-6 bg-gradient-to-b from-surface-container-low to-transparent pointer-events-none z-10"></div>
+<!-- History Items -->
+<div class="flex flex-col gap-3 max-h-[500px] overflow-y-auto pt-2 pb-4 px-2 scrollbar-hide">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center justify-between transition-transform hover:-translate-y-0.5 duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-sm font-semibold text-on-surface">Artırıldı: 14 → 15</span>
+<span class="font-label text-xs text-on-surface-variant">Bugün, 14:32:10</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-transparent rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-sm font-semibold text-on-surface">Artırıldı: 13 → 14</span>
+<span class="font-label text-xs text-on-surface-variant">Bugün, 14:31:05</span>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center justify-between transition-transform hover:-translate-y-0.5 duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-sm font-semibold text-on-surface">Azaltıldı: 14 → 13</span>
+<span class="font-label text-xs text-on-surface-variant">Bugün, 14:28:40</span>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="bg-transparent rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-sm font-semibold text-on-surface">Artırıldı: 13 → 14</span>
+<span class="font-label text-xs text-on-surface-variant">Bugün, 14:25:12</span>
+</div>
+</div>
+</div>
+<!-- Item 5 (Reset) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 flex items-center justify-between transition-transform hover:-translate-y-0.5 duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-lg" data-icon="refresh">refresh</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-sm font-semibold text-on-surface">Sıfırlandı: 42 → 0</span>
+<span class="font-label text-xs text-on-surface-variant">Dün, 09:15:00</span>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-surface-container-low to-transparent pointer-events-none z-10"></div>
+</div>
+<button class="w-full py-3 rounded-xl bg-transparent text-primary hover:bg-primary-container/50 transition-colors font-label text-sm font-medium focus:outline-none focus:ring-2 focus:ring-outline">
+                Tüm Geçmişi Gör
+            </button>
+</aside>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-indigo-50 fixed bottom-0 w-full rounded-t-[32px] shadow-[0_-10px_40px_rgba(0,0,0,0.04)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3" style="background-color: var(--color-surface-container-low);">
+<!-- Active Tab: Sayac -->
+<button aria-label="Sayac" class="flex flex-col items-center justify-center bg-indigo-600 text-white rounded-2xl px-6 py-2 scale-110 -translate-y-2 shadow-lg shadow-indigo-500/40 transition-all duration-300 ease-out focus:outline-none">
+<span class="material-symbols-outlined" data-icon="add_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Sayac</span>
+</button>
+<!-- Inactive Tab: Gecmis -->
+<button aria-label="Gecmis" class="flex flex-col items-center justify-center text-indigo-300 px-4 py-2 hover:text-indigo-500 transition-all duration-300 ease-out focus:outline-none">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Gecmis</span>
+</button>
+<!-- Inactive Tab: Ayarlar -->
+<button aria-label="Ayarlar" class="flex flex-col items-center justify-center text-indigo-300 px-4 py-2 hover:text-indigo-500 transition-all duration-300 ease-out focus:outline-none">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Ayarlar</span>
+</button>
+</nav>
+<!-- Global Styles for Scrollbar Hiding -->
+<style>
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>
